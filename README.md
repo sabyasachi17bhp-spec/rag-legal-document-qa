@@ -42,4 +42,4 @@ A Retrieval-Augmented Generation (RAG) system built over 644 legal documents —
 
 ## Notebook
 
-See [`RAG_Legal_Docs_Cleaned.ipynb`](RAG_Legal_Docs.ipynb) for the full pipeline and analysis.
+See [`RAG_Legal_Docs.ipynb`](RAG_Legal_Docs.ipynb) for the full pipeline and analysis.
